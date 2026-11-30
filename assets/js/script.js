@@ -39,8 +39,174 @@ if (contactForm) {
 }
 
 function closeModal() {
-    successModal.classList.remove('active');
+    if (successModal) {
+        successModal.classList.remove('active');
+    }
 }
+
+// ================= Project Filtering & Case Study Modal =================
+const PROJECT_DETAILS = {
+    'job-board': {
+        title: 'Full-Stack Job Recruitment Platform',
+        image: 'assets/images/projects/job-board-platform.png',
+        summary: 'An enterprise-grade recruitment platform connecting verified employers and candidates through real-time job filtering, role-based dashboards, and automated hiring workflows.',
+        tags: ['Python', 'FastAPI', 'React 18', 'Vite', 'PostgreSQL', 'Docker'],
+        highlights: [
+            'Built RESTful FastAPI endpoints backed by PostgreSQL with clean role-based access for Candidates and Employers.',
+            'Implemented real-time search and filtering by keyword, location, employment type, minimum salary, and date posted.',
+            'Containerized services with Docker and verified reliability using automated test suites (run_tests.py).',
+            'Deployed the decoupled React 18 + Vite frontend live on Vercel.'
+        ],
+        liveUrl: 'https://job-board-platform-frontend-mocha.vercel.app/',
+        githubUrl: 'https://github.com/muhammad-abdullaahh/Job-Board-Platform'
+    },
+    'cakestudio': {
+        title: 'CakeStudio — Bakery E-Commerce Platform',
+        image: 'assets/images/projects/cakestudio.png',
+        summary: 'A full-stack artisan bakery e-commerce platform pairing a responsive React 19 storefront with an async FastAPI + PostgreSQL backend and admin operations console.',
+        tags: ['Python', 'FastAPI', 'React 19', 'Tailwind CSS', 'PostgreSQL', 'Alembic', 'Docker'],
+        highlights: [
+            'Architected async backend services using FastAPI, SQLAlchemy (asyncpg), Pydantic validation, and Alembic schema migrations.',
+            'Implemented JWT authentication, live inventory stock tracking, category filtering, persistent cart, and custom order inquiries.',
+            'Built a dedicated Admin Dashboard tracking revenue, orders, product catalog, customers, and incoming inquiries.',
+            'Covered backend logic with pytest suites and deployed the 3-tier serverless stack on Vercel and Supabase.'
+        ],
+        liveUrl: 'https://cake-studio-53lo.vercel.app/shop',
+        githubUrl: 'https://github.com/muhammad-abdullaahh/CakeStudio'
+    },
+    'flight-management': {
+        title: 'SkyBound — Flight Booking & Fleet System',
+        image: 'assets/images/projects/flight-management.png',
+        summary: 'A cloud-native flight reservation and fleet management system backed by Python 3.12, Supabase PostgreSQL, Vercel Serverless, and Docker.',
+        tags: ['Python 3.12', 'PostgreSQL', 'Supabase', 'REST API', 'Docker', 'Vercel Serverless'],
+        highlights: [
+            'Migrated and seeded 23 domestic and international flight routes in Supabase PostgreSQL with URI-safe connection handling.',
+            'Built decoupled Python WSGI serverless endpoints on Vercel with custom edge rewrites and PATH_INFO normalization.',
+            'Created traveler booking flows with interactive seat selection, ticket confirmation, and an Admin Operations Center.',
+            'Verified reliability with 12 passing automated system, concurrency, security, and unit tests.'
+        ],
+        liveUrl: 'https://flight-management-system-frontend-gamma.vercel.app/',
+        githubUrl: 'https://github.com/muhammad-abdullaahh/Flight-Management-System'
+    },
+    'food-heaven': {
+        title: 'FoodHeaven — Restaurant Ordering & Booking',
+        image: 'assets/images/projects/food-heaven.png',
+        summary: 'A decoupled full-stack restaurant ordering and table reservation platform powered by a Python WSGI REST API, Supabase PostgreSQL, Docker, and Vercel.',
+        tags: ['Python 3.12', 'PostgreSQL', 'REST API', 'Tailwind CSS', 'Docker', 'Vercel'],
+        highlights: [
+            'Built a decoupled Python REST API (psycopg) handling menu categories, promo codes, cart checkout, and table reservations.',
+            'Designed a role-protected Executive Admin Console for managing live orders, menu items, table bookings, and staff accounts.',
+            'Containerized local development via Docker Compose (Python backend + Nginx frontend) with automated backend tests.',
+            'Hosted the live responsive storefront and serverless backend on Vercel.'
+        ],
+        liveUrl: 'https://food-heaven-frontend.vercel.app/',
+        githubUrl: 'https://github.com/muhammad-abdullaahh/Food-Heaven'
+    }
+};
+
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.portfolio-box');
+
+filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        projectCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+                card.classList.remove('hidden');
+            } else {
+                card.classList.add('hidden');
+            }
+        });
+    });
+});
+
+const projectModal = document.getElementById('project-modal');
+const projectModalClose = document.getElementById('project-modal-close');
+const modalImg = document.getElementById('modal-project-img');
+const modalTitle = document.getElementById('modal-project-title');
+const modalSummary = document.getElementById('modal-project-summary');
+const modalTags = document.getElementById('modal-project-tags');
+const modalHighlights = document.getElementById('modal-project-highlights');
+const modalLiveLink = document.getElementById('modal-live-link');
+const modalGithubLink = document.getElementById('modal-github-link');
+
+function openProjectModal(projectKey) {
+    const project = PROJECT_DETAILS[projectKey];
+    if (!project || !projectModal) return;
+
+    modalImg.src = project.image;
+    modalImg.alt = project.title;
+    modalTitle.textContent = project.title;
+    modalSummary.textContent = project.summary;
+
+    modalTags.replaceChildren();
+    project.tags.forEach(tag => {
+        const span = document.createElement('span');
+        span.textContent = tag;
+        modalTags.appendChild(span);
+    });
+
+    modalHighlights.replaceChildren();
+    project.highlights.forEach(point => {
+        const li = document.createElement('li');
+        li.textContent = point;
+        modalHighlights.appendChild(li);
+    });
+
+    modalLiveLink.href = project.liveUrl;
+    modalGithubLink.href = project.githubUrl;
+
+    projectModal.classList.add('active');
+}
+
+function closeProjectModal() {
+    if (projectModal) {
+        projectModal.classList.remove('active');
+    }
+}
+
+document.querySelectorAll('.open-project-modal').forEach(btn => {
+    btn.addEventListener('click', () => {
+        openProjectModal(btn.getAttribute('data-project'));
+    });
+});
+
+document.querySelectorAll('.portfolio-thumb').forEach(thumb => {
+    thumb.style.cursor = 'pointer';
+    thumb.addEventListener('click', () => {
+        const card = thumb.closest('.portfolio-box');
+        if (card) {
+            openProjectModal(card.getAttribute('data-project'));
+        }
+    });
+});
+
+if (projectModalClose) {
+    projectModalClose.addEventListener('click', closeProjectModal);
+}
+
+if (projectModal) {
+    projectModal.addEventListener('click', (e) => {
+        if (e.target === projectModal) closeProjectModal();
+    });
+}
+
+if (successModal) {
+    successModal.addEventListener('click', (e) => {
+        if (e.target === successModal) closeModal();
+    });
+}
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        closeProjectModal();
+        closeModal();
+    }
+});
 
 if (menuIcon && navbar) {
     menuIcon.onclick = (e) => {
@@ -78,8 +244,16 @@ navLinks.forEach(link => {
     });
 });
 
+const scrollProgress = document.getElementById('scroll-progress');
+
 window.addEventListener('scroll', () => {
     const scrollPosition = window.scrollY;
+
+    if (scrollProgress) {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = maxScroll > 0 ? (scrollPosition / maxScroll) * 100 : 0;
+        scrollProgress.style.width = `${progress}%`;
+    }
 
     sections.forEach(sec => {
         const offset = sec.offsetTop - 150;
@@ -275,8 +449,10 @@ if (typeof ScrollReveal !== 'undefined') {
     sr.reveal('.heading', { origin: 'top' });
     sr.reveal('.about-img', { origin: isMobile ? 'bottom' : 'left' });
     sr.reveal('.about-content', { origin: isMobile ? 'bottom' : 'right' });
+    sr.reveal('.offering-card', { origin: 'bottom', interval: 80 });
     sr.reveal('.services-box', { origin: 'bottom', interval: 50 });
     sr.reveal('.experience-card', { origin: 'bottom', interval: 150 });
+    sr.reveal('.credential-card', { origin: 'bottom', interval: 100 });
     sr.reveal('.portfolio-box', { origin: 'bottom', interval: 100 });
     sr.reveal('.contact form', { origin: 'bottom' });
 }

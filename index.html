@@ -11,21 +11,20 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <title>Muhammad Abdullah | Full Stack Developer & Software Engineer</title>
+    <title>Muhammad Abdullah | Full-Stack Developer (Python, FastAPI, React & PostgreSQL)</title>
     <meta name="description"
-        content="Explore the interactive portfolio of Muhammad Abdullah, a passionate Full Stack and Software Developer specializing in modern web solutions.">
+        content="Portfolio of Muhammad Abdullah, a Full-Stack Developer specializing in Python (FastAPI), React, PostgreSQL, RESTful APIs, and Dockerized cloud deployments.">
 
     <!-- box icons -->
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <!-- custom css -->
     <link rel="stylesheet" href="assets/css/styles.css">
-
 </head>
 
 <body>
     <canvas id="particle-canvas"></canvas>
     <div class="theme-switcher">
-        <div class="theme-btn">
+        <div class="theme-btn" title="Switch Theme" role="button" aria-label="Switch Theme">
             <i class='bx bx-palette'></i>
         </div>
         <div class="theme-options">
@@ -33,6 +32,7 @@
             <div class="theme-opt light" data-theme="light" title="Light Theme"></div>
         </div>
     </div>
+
     <!-- ========================= header design ============================= -->
     <header class="header">
         <a href="#home" class="logo">Abdullah<span>.</span></a>
@@ -52,21 +52,34 @@
     <!-- ============================ home section design ============================== -->
     <section class="home" id="home">
         <div class="home-content">
+            <div class="availability-badge">
+                <span class="pulse-dot"></span>
+                <span>Available for Freelance &amp; Contract Projects</span>
+            </div>
             <h4>Hello, I'm</h4>
             <h1>Muhammad Abdullah</h1>
-            <h2><span>Software Engineer</span></h2>
-            <p>Software Engineering Student & Cybersecurity Enthusiast | Building secure, real-world web & desktop
-                applications with Python, React, and PostgreSQL.</p>
-            <div class="social-media">
-                <!-- <a href="https://www.instagram.com/developer_web14/" target="_blank"><i class='bx bxl-instagram'></i></a> -->
-                <a href="https://www.linkedin.com/in/muhammad-abdullah2005/" target="_blank"><i
-                        class='bx bxl-linkedin'></i></a>
-                <a href="https://github.com/muhammad-abdullaahh" target="_blank"><i class='bx bxl-github'></i></a>
-                <a href="https://mail.google.com/mail/u/0/" target="_blank"><i class='bx bxl-gmail'></i></a>
+            <h2><span>Full-Stack Developer</span> | Python, FastAPI, React &amp; PostgreSQL</h2>
+            <p>I architect and build scalable web applications, high-performance REST APIs, and production PostgreSQL
+                databases—containerized with Docker and deployed cleanly to the cloud.</p>
 
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/muhammad-abdullah2005/" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/muhammad-abdullaahh" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub" title="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="#contact" aria-label="Contact Me" title="Send a Message"><i class='bx bx-envelope'></i></a>
             </div>
-            <a href="assets/docs/MUHAMMAD_ABDULLAH-resume.pdf" download="MUHAMMAD_ABDULLAH-resume.pdf" class="btn"
-                target="_blank">Download CV</a>
+
+            <div class="hero-cta-group">
+                <a href="https://www.upwork.com/freelancers/~01765ae1e253c199ae" target="_blank"
+                    rel="noopener noreferrer" class="btn">
+                    Hire on Upwork <i class='bx bx-link-external'></i>
+                </a>
+                <a href="assets/docs/MUHAMMAD_ABDULLAH-resume.pdf" download="MUHAMMAD_ABDULLAH-resume.pdf"
+                    class="btn btn-outline" target="_blank">
+                    Download CV <i class='bx bx-download'></i>
+                </a>
+            </div>
         </div>
 
         <div class="home-img">
@@ -83,104 +96,132 @@
 
         <div class="about-content">
             <h2 class="heading">About <span>Me</span></h2>
-            <h3>Full stack and Software Developer !</h3>
-            <p>Hi, I'm Abdullah, a full stack developer and Software Engineering student in Karachi. I build web app and
-                desktop apps that look good, work well on any screen. <br><br>
-                I build complete applications with React on the front end and Python (FastAPI) with PostgreSQL on the
-                back end, including login systems, databases, and deployment. I also work as a Backend Developer intern,
-                where I build real APIs. <br><br>
-                Alongside my degree, I'm studying Cyber Security and Digital Forensics, so I think about security while
-                I code, not after. <br><br>
-                I like building things people can click, test, and learn from. If you have an idea, I'd love to help
-                build it.</p>
+            <h3>Full-Stack Engineer &amp; System Architect</h3>
+            <p>Looking for a reliable engineer to architect and build a scalable web application, REST API, or
+                database-driven platform? I specialize in full-stack development using <strong>Python
+                    (FastAPI)</strong>,
+                <strong>React</strong>, and <strong>PostgreSQL</strong>.<br><br>
+                I don't just patch code together—I structure applications cleanly from the database schema up to the UI
+                following <strong>SOLID principles</strong>, proven <strong>Design Patterns</strong> (Factory, Builder,
+                Adapter, Decorator, Singleton), and decoupled 3-tier client-server architectures, backed by automated
+                tests (<code>pytest</code> / <code>unittest</code>) and <strong>Docker</strong> containerization.
+            </p>
+
+            <div class="about-highlights">
+                <div class="highlight-item">
+                    <i class='bx bx-server'></i>
+                    <div>
+                        <h4>Backend &amp; APIs</h4>
+                        <p>FastAPI, SQLAlchemy, JWT Auth &amp; Automated Testing</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <i class='bx bxl-react'></i>
+                    <div>
+                        <h4>Modern Frontends</h4>
+                        <p>React, Vite, TypeScript &amp; Tailwind CSS</p>
+                    </div>
+                </div>
+                <div class="highlight-item">
+                    <i class='bx bx-data'></i>
+                    <div>
+                        <h4>Data &amp; DevOps</h4>
+                        <p>PostgreSQL, Supabase, Docker &amp; Vercel</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
     <!-- ============================ about section design ends ============================== -->
 
-    <!-- ============================ service section design ============================== -->
+    <!-- ============================ service & skills section design ============================== -->
     <section class="service" id="services">
-        <h2 class="heading">My <span>Skills</span></h2>
+        <h2 class="heading">Services &amp; <span>Skills</span></h2>
 
+        <div class="offerings-grid">
+            <div class="offering-card">
+                <i class='bx bx-layer'></i>
+                <h3>Full-Stack Web Apps</h3>
+                <p>Complete React + Python/FastAPI applications with role-based dashboards, auth, and responsive UI.</p>
+            </div>
+            <div class="offering-card">
+                <i class='bx bx-transfer-alt'></i>
+                <h3>RESTful APIs &amp; Auth</h3>
+                <p>Clean, documented FastAPI endpoints with Pydantic validation, JWT security, and pytest suites.</p>
+            </div>
+            <div class="offering-card">
+                <i class='bx bxl-postgresql'></i>
+                <h3>PostgreSQL Architecture</h3>
+                <p>Relational schema design, SQLAlchemy/Alembic migrations, query optimization, and Supabase setup.</p>
+            </div>
+            <div class="offering-card">
+                <i class='bx bxl-docker'></i>
+                <h3>Docker &amp; Cloud Deploy</h3>
+                <p>Containerized Docker Compose setups and smooth production deployments on Vercel.</p>
+            </div>
+        </div>
+
+        <h3 class="subheading">Core Technical Stack</h3>
         <div class="services-container">
             <div class="services-box">
                 <i class='bx bxl-python'></i>
                 <h3>Python</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-bug'></i>
-                <h3>Application Pentesting</h3>
-            </div>
-            <div class="services-box">
-                <i class='bx bx-code-curly'></i>
-                <h3>C</h3>
-            </div>
-            <div class="services-box">
-                <i class='bx bxl-javascript'></i>
-                <h3>JavaScript</h3>
+                <i class='bx bx-bolt-circle'></i>
+                <h3>FastAPI</h3>
             </div>
             <div class="services-box">
                 <i class='bx bxl-react'></i>
                 <h3>React</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-bolt-circle'></i>
-                <h3>FastAPI</h3>
-            </div>
-            <div class="services-box">
                 <i class='bx bxl-postgresql'></i>
                 <h3>PostgreSQL</h3>
             </div>
             <div class="services-box">
-                <i class='bx bxl-java'></i>
-                <h3>Java</h3>
+                <i class='bx bx-transfer-alt'></i>
+                <h3>RESTful APIs</h3>
             </div>
             <div class="services-box">
-                <i class='bx bxl-git'></i>
-                <h3>Git / GitHub</h3>
+                <i class='bx bxl-javascript'></i>
+                <h3>JavaScript</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-send'></i>
-                <h3>Postman / Swagger</h3>
+                <i class='bx bxl-typescript'></i>
+                <h3>TypeScript</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-network-chart'></i>
-                <h3>Computer Networking</h3>
+                <i class='bx bxl-docker'></i>
+                <h3>Docker</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-shield-quarter'></i>
-                <h3>Burpsuite</h3>
-            </div>
-            <div class="services-box">
-                <i class='bx bx-radar'></i>
-                <h3>Nmap / Zenmap</h3>
-            </div>
-            <div class="services-box">
-                <i class='bx bx-terminal'></i>
-                <h3>Low-Level Languages</h3>
-            </div>
-            <div class="services-box">
-                <i class='bx bx-code-alt'></i>
-                <h3>.NET Framework</h3>
-            </div>
-            <div class="services-box">
-                <i class='bx bx-brain'></i>
-                <h3>DSA</h3>
+                <i class='bx bx-cube-alt'></i>
+                <h3>SQLAlchemy</h3>
             </div>
             <div class="services-box">
                 <i class='bx bx-data'></i>
                 <h3>SQL</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-command'></i>
-                <h3>CLI</h3>
+                <i class='bx bxl-tailwind-css'></i>
+                <h3>Tailwind CSS</h3>
             </div>
             <div class="services-box">
-                <i class='bx bx-chip'></i>
-                <h3>Digital Logic Design</h3>
+                <i class='bx bx-table'></i>
+                <h3>Database Design</h3>
             </div>
             <div class="services-box">
                 <i class='bx bx-sitemap'></i>
-                <h3>Algorithm Design and Analysis</h3>
+                <h3>Software Architecture</h3>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-check-shield'></i>
+                <h3>Automated Testing</h3>
+            </div>
+            <div class="services-box">
+                <i class='bx bxl-git'></i>
+                <h3>Git &amp; GitHub</h3>
             </div>
         </div>
     </section>
@@ -199,22 +240,24 @@
                     <div class="exp-title-group">
                         <div class="exp-title-row">
                             <h3>Software Engineer Intern</h3>
-                            <span class="exp-badge active"><span class="pulse-dot"></span> Jul 2026 – Present</span>
+                            <span class="exp-badge">Jul 2026 – Oct 2026</span>
                         </div>
                         <h4 class="company-name">ByteCorp Technologies <span class="exp-type">• Internship</span></h4>
                         <p class="exp-location"><i class='bx bx-map-pin'></i> Karachi, Sindh, Pakistan • On-site</p>
                     </div>
                 </div>
                 <div class="exp-body">
-                    <p>Contributing as a Software Engineer Intern at ByteCorp, actively building and scaling real-world
-                        software solutions. Working with engineering teams on backend architecture, application
-                        performance, and implementing robust production features.</p>
+                    <ul class="exp-list">
+                        <li>Engineered and maintained production backend features using Python and .NET.</li>
+                        <li>Collaborated with engineering teams on API integration, debugging, and database support for
+                            live systems.</li>
+                    </ul>
                     <div class="exp-skills">
                         <span>Python</span>
-                        <span>.NET Framework</span>
-                        <span>Backend Development</span>
-                        <span>FastAPI</span>
-                        <span>Git & GitHub</span>
+                        <span>Backend Architecture</span>
+                        <span>API Integration</span>
+                        <span>.NET</span>
+                        <span>Git &amp; GitHub</span>
                     </div>
                 </div>
             </div>
@@ -235,14 +278,41 @@
                     </div>
                 </div>
                 <div class="exp-body">
-                    <p>Worked on developing and maintaining backend systems, engineering secure RESTful APIs, managing
-                        database structures, and implementing server-side business logic for production services.</p>
+                    <ul class="exp-list">
+                        <li>Developed and maintained backend REST APIs and server-side business logic.</li>
+                        <li>Designed and managed relational database schemas and SQL queries for production services.
+                        </li>
+                    </ul>
                     <div class="exp-skills">
-                        <span>RESTful APIs</span>
-                        <span>Database Management</span>
                         <span>Python</span>
-                        <span>SQL</span>
+                        <span>RESTful APIs</span>
+                        <span>PostgreSQL / SQL</span>
+                        <span>Database Design</span>
                         <span>Server Architecture</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="credentials-grid">
+                <div class="credential-card">
+                    <div class="exp-icon">
+                        <i class='bx bxs-graduation'></i>
+                    </div>
+                    <div>
+                        <span class="credential-label">Education • 2024 – 2028 (Expected)</span>
+                        <h4>BS in Software Engineering</h4>
+                        <p>Bahria University, Karachi</p>
+                    </div>
+                </div>
+
+                <div class="credential-card">
+                    <div class="exp-icon">
+                        <i class='bx bx-certification'></i>
+                    </div>
+                    <div>
+                        <span class="credential-label">Certification • March 2026</span>
+                        <h4>AI Engineer for Developers Associate</h4>
+                        <p>DataCamp • ID: <code>AIEDA0019679888612</code></p>
                     </div>
                 </div>
             </div>
@@ -252,90 +322,182 @@
 
     <!-- ============================ portfolio section design ============================== -->
     <section class="portfolio" id="portfolio">
-        <h2 class="heading">My Latest <span>Projects</span></h2>
+        <h2 class="heading">Featured <span>Projects</span></h2>
+
+        <div class="portfolio-filters" role="tablist" aria-label="Filter projects by tech stack">
+            <button type="button" class="filter-btn active" data-filter="all">All Projects (4)</button>
+            <button type="button" class="filter-btn" data-filter="react-stack">Python + React + PostgreSQL</button>
+            <button type="button" class="filter-btn" data-filter="python-stack">Python + PostgreSQL</button>
+        </div>
 
         <div class="portfolio-container">
-            <div class="portfolio-box">
-                <img src="assets/images/projects/network-monitoring.png" alt="Network Monitoring System">
-                <div class="portfolio-layer">
-                    <h4>NETWORK MONITORING SYSTEM</h4>
-                    <p>A multi-task Python and HTML-based project simulating a real-world network infrastructure
-                        management system.</p>
-                    <a href="https://github.com/muhammad-abdullaahh/Network-Source-Monitoring-And-Access-Management-System"
-                        target="_blank"><i class='bx bx-link-external'></i></a>
+            <article class="portfolio-box" data-category="react-stack" data-project="job-board">
+                <div class="portfolio-thumb">
+                    <img src="assets/images/projects/job-board-platform.png"
+                        alt="Job Board Platform — FastAPI, React & PostgreSQL">
+                    <span class="project-badge">Live on Vercel</span>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="assets/images/projects/secure-login.png" alt="Secure Login System">
-                <div class="portfolio-layer">
-                    <h4>SECURE LOGIN SYSTEM</h4>
-                    <p>A professional-grade authentication system with password security, brute-force protection, and
-                        SQL injection defense.</p>
-                    <a href="https://github.com/muhammad-abdullaahh/Secure-Login-System" target="_blank"><i
-                            class='bx bx-link-external'></i></a>
+                <div class="portfolio-content">
+                    <h4>Full-Stack Job Recruitment Platform</h4>
+                    <p>Enterprise-grade recruitment portal with real-time job filtering, candidate tracking, and
+                        role-based employer dashboards.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>React 18</span>
+                        <span>PostgreSQL</span>
+                        <span>Docker</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://job-board-platform-frontend-mocha.vercel.app/" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-primary-sm">
+                            Live Demo <i class='bx bx-link-external'></i>
+                        </a>
+                        <a href="https://github.com/muhammad-abdullaahh/Job-Board-Platform" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-ghost-sm">
+                            <i class='bx bxl-github'></i> Code
+                        </a>
+                        <button type="button" class="btn-sm btn-ghost-sm open-project-modal" data-project="job-board">
+                            <i class='bx bx-info-circle'></i> Details
+                        </button>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="assets/images/projects/vampire.jpeg" alt="Vampire Epidemic">
-                <div class="portfolio-layer">
-                    <h4>VAMPIRE EPIDEMIC</h4>
-                    <p>A gripping horror-survival experience developed in C#, challenging players to survive a dark city
-                        plagued by a supernatural outbreak.</p>
-                    <a href="https://github.com/muhammad-abdullaahh/Vampire-Epidemic-CSharp" target="_blank"><i
-                            class='bx bx-link-external'></i></a>
+            </article>
+
+            <article class="portfolio-box" data-category="react-stack" data-project="cakestudio">
+                <div class="portfolio-thumb">
+                    <img src="assets/images/projects/cakestudio.png" alt="CakeStudio — Bakery E-Commerce Platform">
+                    <span class="project-badge">Live on Vercel</span>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="assets/images/projects/job-board-platform.png" alt="Job Board Platform">
-                <div class="portfolio-layer">
-                    <h4>JOB BOARD PLATFORM</h4>
-                    <p>An enterprise-grade full-stack recruitment platform with FastAPI, PostgreSQL, and React featuring
-                        role-based dashboards and automated hiring workflows.</p>
-                    <a href="https://github.com/muhammad-abdullaahh/Job-Board-Platform" target="_blank"><i
-                            class='bx bx-link-external'></i></a>
+                <div class="portfolio-content">
+                    <h4>CakeStudio — Bakery E-Commerce Platform</h4>
+                    <p>Full-stack e-commerce storefront and admin operations console with live inventory tracking,
+                        async FastAPI endpoints, and Alembic migrations.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>React 19</span>
+                        <span>PostgreSQL</span>
+                        <span>Docker</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://cake-studio-53lo.vercel.app/shop" target="_blank" rel="noopener noreferrer"
+                            class="btn-sm btn-primary-sm">
+                            Live Demo <i class='bx bx-link-external'></i>
+                        </a>
+                        <a href="https://github.com/muhammad-abdullaahh/CakeStudio" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-ghost-sm">
+                            <i class='bx bxl-github'></i> Code
+                        </a>
+                        <button type="button" class="btn-sm btn-ghost-sm open-project-modal" data-project="cakestudio">
+                            <i class='bx bx-info-circle'></i> Details
+                        </button>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="assets/images/projects/algo_puzzle.png" alt="Algo Puzzle Board">
-                <div class="portfolio-layer">
-                    <h4>ALGO PUZZLE BOARD</h4>
-                    <p>An interactive board designed to simplify DSA learning with hands-on algorithm visualizations.
-                    </p>
-                    <a href="https://github.com/muhammad-abdullaahh/Algo-puzzle-Board" target="_blank"><i
-                            class='bx bx-link-external'></i></a>
+            </article>
+
+            <article class="portfolio-box" data-category="python-stack" data-project="flight-management">
+                <div class="portfolio-thumb">
+                    <img src="assets/images/projects/flight-management.png"
+                        alt="SkyBound — Flight Booking & Fleet Management System">
+                    <span class="project-badge">Live on Vercel</span>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="assets/images/projects/food-heaven.png" alt="Food Heaven">
-                <div class="portfolio-layer">
-                    <h4>FOOD HEAVEN</h4>
-                    <p>A premium, full-stack restaurant management system built with ASP.NET Core MVC and Tailwind CSS.
-                    </p>
-                    <a href="https://github.com/muhammad-abdullaahh/Food-Heaven" target="_blank"><i
-                            class='bx bx-link-external'></i></a>
+                <div class="portfolio-content">
+                    <h4>SkyBound — Flight Booking &amp; Fleet System</h4>
+                    <p>Cloud-native flight reservation platform with seat selection, admin fleet directory, Supabase
+                        PostgreSQL, and 12 passing automated tests.</p>
+                    <div class="project-tags">
+                        <span>Python 3.12</span>
+                        <span>PostgreSQL</span>
+                        <span>REST API</span>
+                        <span>Docker</span>
+                        <span>Vercel</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://flight-management-system-frontend-gamma.vercel.app/" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-primary-sm">
+                            Live Demo <i class='bx bx-link-external'></i>
+                        </a>
+                        <a href="https://github.com/muhammad-abdullaahh/Flight-Management-System" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-ghost-sm">
+                            <i class='bx bxl-github'></i> Code
+                        </a>
+                        <button type="button" class="btn-sm btn-ghost-sm open-project-modal"
+                            data-project="flight-management">
+                            <i class='bx bx-info-circle'></i> Details
+                        </button>
+                    </div>
                 </div>
-            </div>
+            </article>
+
+            <article class="portfolio-box" data-category="python-stack" data-project="food-heaven">
+                <div class="portfolio-thumb">
+                    <img src="assets/images/projects/food-heaven.png"
+                        alt="FoodHeaven — Restaurant Ordering & Booking Platform">
+                    <span class="project-badge">Live on Vercel</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>FoodHeaven — Restaurant Ordering &amp; Booking</h4>
+                    <p>Decoupled restaurant ordering, persistent cart, and table reservation system featuring a
+                        role-protected executive admin dashboard.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>PostgreSQL</span>
+                        <span>REST API</span>
+                        <span>Tailwind CSS</span>
+                        <span>Docker</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://food-heaven-frontend.vercel.app/" target="_blank" rel="noopener noreferrer"
+                            class="btn-sm btn-primary-sm">
+                            Live Demo <i class='bx bx-link-external'></i>
+                        </a>
+                        <a href="https://github.com/muhammad-abdullaahh/Food-Heaven" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-ghost-sm">
+                            <i class='bx bxl-github'></i> Code
+                        </a>
+                        <button type="button" class="btn-sm btn-ghost-sm open-project-modal" data-project="food-heaven">
+                            <i class='bx bx-info-circle'></i> Details
+                        </button>
+                    </div>
+                </div>
+            </article>
         </div>
     </section>
     <!-- ============================ portfolio section design ends ============================== -->
 
     <!-- ============================ contact section design ============================== -->
     <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me!</span></h2>
+        <h2 class="heading">Start a <span>Project</span></h2>
+        <p class="contact-subtitle">
+            Prefer escrow protection? <a href="https://www.upwork.com/freelancers/~01765ae1e253c199ae" target="_blank"
+                rel="noopener noreferrer">Hire me directly on Upwork</a> or send your project requirements below.
+        </p>
+
         <form action="https://api.web3forms.com/submit" method="POST" id="contact-form">
             <input type="hidden" name="access_key" value="f896c54e-bbb1-4454-8075-5b73844422aa">
             <input type="hidden" name="from_name" value="Portfolio Abdullah">
-            <input type="hidden" name="subject" value="New Message from Portfolio">
             <div class="input-box">
                 <input type="text" placeholder="Full Name" name="name" required>
                 <input type="email" placeholder="Email Address" name="email" required>
             </div>
             <div class="input-box">
-                <input type="tel" placeholder="Mobile Number" name="phone">
-                <input type="text" placeholder="Email Subject" name="subject" required>
+                <select name="service" aria-label="Project Scope">
+                    <option value="Full-Stack Web App (Python + React + PostgreSQL)">Full-Stack Web App (Python + React
+                        + PostgreSQL)</option>
+                    <option value="Python / FastAPI REST API & Database">Python / FastAPI REST API &amp; Database
+                    </option>
+                    <option value="Bug Fix / Feature Addition">Bug Fix / Feature Addition</option>
+                    <option value="Docker & Cloud Deployment">Docker &amp; Cloud Deployment</option>
+                    <option value="Other Project Inquiry">Other Project Inquiry</option>
+                </select>
+                <input type="text" placeholder="Project Subject" name="subject" required>
             </div>
-            <textarea id="message" cols="30" rows="10" placeholder="Your Message" name="message" required></textarea>
+            <textarea id="message" cols="30" rows="10"
+                placeholder="Tell me about your project goals, timeline, and tech stack..." name="message"
+                required></textarea>
             <button type="submit" class="btn">Send Message</button>
+            <p class="form-note"><i class='bx bx-time-five'></i> Fast response • Typically replies within a Minutes</p>
         </form>
     </section>
     <!-- ============================ contact section design ends ============================== -->
@@ -343,21 +505,43 @@
     <!-- ================================= footer design ==================================== -->
     <footer class="footer">
         <div class="footer-text">
-            <p>Copyright &copy; 2026 by Muhammad Abdullah | All Rights Reserved.</p>
+            <p>Copyright &copy; 2026 by Muhammad Abdullah | Full-Stack Developer (Python, React &amp; PostgreSQL)</p>
         </div>
 
         <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+            <a href="#home" aria-label="Back to top"><i class='bx bx-up-arrow-alt'></i></a>
         </div>
     </footer>
 
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+        <div class="modal-content project-modal-content">
+            <button type="button" class="modal-close" id="project-modal-close" aria-label="Close project details">
+                <i class='bx bx-x'></i>
+            </button>
+            <img id="modal-project-img" src="" alt="" class="modal-project-img">
+            <h2 id="modal-project-title"></h2>
+            <p id="modal-project-summary" class="modal-project-summary"></p>
+            <div id="modal-project-tags" class="project-tags modal-tags"></div>
+            <ul id="modal-project-highlights" class="modal-project-highlights"></ul>
+            <div class="modal-project-actions">
+                <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn">
+                    Live Demo <i class='bx bx-link-external'></i>
+                </a>
+                <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    GitHub Repo <i class='bx bxl-github'></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <!-- Success Modal -->
-    <div id="success-modal" class="modal">
+    <div id="success-modal" class="modal" role="dialog" aria-modal="true">
         <div class="modal-content">
             <i class='bx bx-check-circle'></i>
             <h2>Message Sent!</h2>
             <p>Thank you for reaching out. I'll get back to you as soon as possible.</p>
-            <button class="btn" onclick="closeModal()">Close</button>
+            <button type="button" class="btn" onclick="closeModal()">Close</button>
         </div>
     </div>
 
