@@ -439,11 +439,11 @@ if (typeof ScrollReveal !== 'undefined') {
     const isMobile = window.innerWidth <= 768;
 
     const sr = ScrollReveal({
-        distance: isMobile ? '25px' : '50px',
-        duration: 900,
-        delay: 100,
+        distance: isMobile ? '20px' : '35px',
+        duration: 650,
+        delay: 50,
         reset: false,
-        viewFactor: 0.15
+        viewFactor: 0.03
     });
 
     sr.reveal('.heading', { origin: 'top' });
