@@ -15,6 +15,10 @@
     <meta name="description"
         content="Portfolio of Muhammad Abdullah, a Full-Stack Developer specializing in Python (FastAPI), React, PostgreSQL, RESTful APIs, and Dockerized cloud deployments.">
 
+    <!-- favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png">
     <!-- box icons -->
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <!-- custom css -->
@@ -22,6 +26,7 @@
 </head>
 
 <body>
+    <div id="scroll-progress" aria-hidden="true"></div>
     <canvas id="particle-canvas"></canvas>
     <div class="theme-switcher">
         <div class="theme-btn" title="Switch Theme" role="button" aria-label="Switch Theme">
@@ -42,7 +47,7 @@
             <a href="#services">Skills</a>
             <a href="#experience">Experience</a>
             <a href="#portfolio">Projects</a>
-            <a href="#contact">Contact</a>
+            <a href="#contact" class="nav-cta">Hire Me</a>
         </nav>
 
         <i class='bx bx-menu' id="menu-icon"></i>
@@ -80,10 +85,34 @@
                     Download CV <i class='bx bx-download'></i>
                 </a>
             </div>
+
+            <div class="hero-metrics">
+                <div class="metric-item">
+                    <strong>4 Live</strong>
+                    <span>Deployed Apps</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <strong>3-Tier</strong>
+                    <span>FastAPI + React + SQL</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item">
+                    <strong>100%</strong>
+                    <span>Docker &amp; Tested</span>
+                </div>
+            </div>
         </div>
 
         <div class="home-img">
-            <img src="assets/images/profile-transparent.png" alt="Muhammad Abdullah">
+            <div class="hero-visual">
+                <div class="hero-glow"></div>
+                <img src="assets/images/profile-transparent.png" alt="Muhammad Abdullah">
+                <div class="floating-chip chip-1"><i class='bx bxl-python'></i> Python / FastAPI</div>
+                <div class="floating-chip chip-2"><i class='bx bxl-react'></i> React &amp; Vite</div>
+                <div class="floating-chip chip-3"><i class='bx bxl-postgresql'></i> PostgreSQL</div>
+                <div class="floating-chip chip-4"><i class='bx bxl-docker'></i> Docker</div>
+            </div>
         </div>
     </section>
     <!-- ======================== home section design ends ========================= -->
@@ -497,7 +526,7 @@
                 placeholder="Tell me about your project goals, timeline, and tech stack..." name="message"
                 required></textarea>
             <button type="submit" class="btn">Send Message</button>
-            <p class="form-note"><i class='bx bx-time-five'></i> Fast response • Typically replies within a Minutes</p>
+            <p class="form-note"><i class='bx bx-time-five'></i> Fast response • Typically replies within minutes</p>
         </form>
     </section>
     <!-- ============================ contact section design ends ============================== -->
