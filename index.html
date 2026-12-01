@@ -64,8 +64,8 @@
             <h4>Hello, I'm</h4>
             <h1>Muhammad Abdullah</h1>
             <h2><span>Software Engineer</span> | Python, FastAPI, React &amp; PostgreSQL</h2>
-            <p>I architect and build scalable web applications, high-performance REST APIs, and production PostgreSQL
-                databases—containerized with Docker and deployed cleanly to the cloud.</p>
+            <p>I architect and build scalable web applications, security-first REST APIs (JWT, RBAC &amp; OWASP-aware),
+                and production PostgreSQL databases—containerized with Docker and deployed cleanly to the cloud.</p>
 
             <div class="social-media">
                 <a href="https://www.linkedin.com/in/muhammad-abdullah2005/" target="_blank" rel="noopener noreferrer"
@@ -127,15 +127,17 @@
 
         <div class="about-content">
             <h2 class="heading">About <span>Me</span></h2>
-            <h3>Full-Stack Engineer &amp; System Architect</h3>
+            <h3>Full-Stack Engineer &amp; Security-First Architect</h3>
             <p>Looking for a reliable engineer to architect and build a scalable web application, REST API, or
                 database-driven platform? I specialize in full-stack development using <strong>Python
                     (FastAPI)</strong>,
                 <strong>React</strong>, and <strong>PostgreSQL</strong>.<br><br>
-                I don't just patch code together—I structure applications cleanly from the database schema up to the UI
-                following <strong>SOLID principles</strong>, proven <strong>Design Patterns</strong> (Factory, Builder,
-                Adapter, Decorator, Singleton), and decoupled 3-tier client-server architectures, backed by automated
-                tests (<code>pytest</code> / <code>unittest</code>) and <strong>Docker</strong> containerization.
+                I structure applications cleanly from the database schema up to the UI following <strong>SOLID
+                    principles</strong>, proven <strong>Design Patterns</strong> (Factory, Builder, Adapter, Decorator,
+                Singleton), and decoupled 3-tier architectures. With an additional background in <strong>Cybersecurity
+                    &amp; Digital Forensics</strong>, I build security into every layer from day one—covering JWT/RBAC
+                auth, password hashing, input sanitization, and SQL injection defense, backed by automated tests
+                (<code>pytest</code> / <code>unittest</code>) and <strong>Docker</strong>.
             </p>
 
             <div class="about-highlights">
@@ -178,7 +180,8 @@
             <div class="offering-card">
                 <i class='bx bx-transfer-alt'></i>
                 <h3>RESTful APIs &amp; Auth</h3>
-                <p>Clean, documented FastAPI endpoints with Pydantic validation, JWT security, and pytest suites.</p>
+                <p>Clean FastAPI endpoints with Pydantic validation, JWT/RBAC security, OWASP safeguards, and pytest
+                    suites.</p>
             </div>
             <div class="offering-card">
                 <i class='bx bxl-postgresql'></i>
@@ -249,6 +252,10 @@
             <div class="services-box">
                 <i class='bx bx-check-shield'></i>
                 <h3>Automated Testing</h3>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-lock-alt'></i>
+                <h3>AppSec &amp; Auth</h3>
             </div>
             <div class="services-box">
                 <i class='bx bxl-git'></i>
@@ -338,6 +345,17 @@
 
                 <div class="credential-card">
                     <div class="exp-icon">
+                        <i class='bx bx-shield-quarter'></i>
+                    </div>
+                    <div>
+                        <span class="credential-label">Diploma • Cybersecurity</span>
+                        <h4>Cyber Security &amp; Digital Forensics</h4>
+                        <p>Aptech Learning, Karachi</p>
+                    </div>
+                </div>
+
+                <div class="credential-card">
+                    <div class="exp-icon">
                         <i class='bx bx-certification'></i>
                     </div>
                     <div>
@@ -356,9 +374,10 @@
         <h2 class="heading">Featured <span>Projects</span></h2>
 
         <div class="portfolio-filters" role="tablist" aria-label="Filter projects by tech stack">
-            <button type="button" class="filter-btn active" data-filter="all">All Projects (4)</button>
+            <button type="button" class="filter-btn active" data-filter="all">All Projects (6)</button>
             <button type="button" class="filter-btn" data-filter="react-stack">Python + React + PostgreSQL</button>
             <button type="button" class="filter-btn" data-filter="python-stack">Python + PostgreSQL</button>
+            <button type="button" class="filter-btn" data-filter="security-stack">Cybersecurity &amp; Tooling</button>
         </div>
 
         <div class="portfolio-container">
@@ -488,6 +507,62 @@
                             <i class='bx bxl-github'></i> Code
                         </a>
                         <button type="button" class="btn-sm btn-ghost-sm open-project-modal" data-project="food-heaven">
+                            <i class='bx bx-info-circle'></i> Details
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-box" data-category="security-stack" data-project="silent-snare">
+                <div class="portfolio-thumb">
+                    <img src="assets/images/projects/silent-snare.png"
+                        alt="SilentSnare — MITM Simulation & Security Inspection Platform">
+                    <span class="project-badge badge-security">Security Tool</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>SilentSnare — MITM &amp; TLS Inspector</h4>
+                    <p>Interactive Python &amp; Streamlit network security simulator demonstrating ARP cache poisoning,
+                        MITM interception, payload tampering, and SSL/TLS protection.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>Network Security</span>
+                        <span>TLS / ARP</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/muhammad-abdullaahh/Silent-Snare" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-primary-sm">
+                            <i class='bx bxl-github'></i> View on GitHub
+                        </a>
+                        <button type="button" class="btn-sm btn-ghost-sm open-project-modal" data-project="silent-snare">
+                            <i class='bx bx-info-circle'></i> Details
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="portfolio-box" data-category="security-stack" data-project="cipherguard">
+                <div class="portfolio-thumb">
+                    <img src="assets/images/projects/cipherguard.png"
+                        alt="CipherGuard — Public Key Encryption & Email Security Simulation">
+                    <span class="project-badge badge-security">TechWiz 6</span>
+                </div>
+                <div class="portfolio-content">
+                    <h4>CipherGuard — Public Key Crypto Simulator</h4>
+                    <p>Python security simulation built for TechWiz 6 demonstrating Public Key Encryption, secure email
+                        exchange, VPN tunneling, and digital signature verification.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Public Key Crypto</span>
+                        <span>Digital Signatures</span>
+                        <span>AppSec</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/muhammad-abdullaahh/CipherGuard" target="_blank"
+                            rel="noopener noreferrer" class="btn-sm btn-primary-sm">
+                            <i class='bx bxl-github'></i> View on GitHub
+                        </a>
+                        <button type="button" class="btn-sm btn-ghost-sm open-project-modal" data-project="cipherguard">
                             <i class='bx bx-info-circle'></i> Details
                         </button>
                     </div>

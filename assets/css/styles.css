@@ -1698,8 +1698,8 @@ span {
 
 .credentials-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 2.5rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.2rem;
     margin-top: 1rem;
 }
 
@@ -2274,5 +2274,15 @@ body.light-theme .floating-chip {
     .portfolio-github-btn {
         font-size: 1.3rem;
         padding: 1rem 1.6rem;
+    }
+}
+
+.project-badge.badge-security {
+    background: rgba(112, 0, 255, 0.88);
+}
+
+@media (max-width: 991px) {
+    .credentials-grid {
+        grid-template-columns: minmax(0, 1fr);
     }
 }

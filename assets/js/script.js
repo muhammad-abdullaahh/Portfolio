@@ -101,6 +101,32 @@ const PROJECT_DETAILS = {
         ],
         liveUrl: 'https://food-heaven-frontend.vercel.app/',
         githubUrl: 'https://github.com/muhammad-abdullaahh/Food-Heaven'
+    },
+    'silent-snare': {
+        title: 'SilentSnare — MITM & TLS Security Inspector',
+        image: 'assets/images/projects/silent-snare.png',
+        summary: 'An interactive Python and Streamlit network security simulation platform demonstrating ARP Cache Poisoning, Man-in-the-Middle packet interception, payload tampering, and SSL/TLS defense.',
+        tags: ['Python', 'Streamlit', 'SVG Topology', 'Network Security', 'SSL / TLS'],
+        highlights: [
+            'Built a real-time animated SVG network topology visualizing packet transmission, ARP poison waves, and TLS shield bubbles.',
+            'Implemented a 3-stage side-by-side encryption inspector comparing Sender plaintext, MITM probe tampering, and TLS integrity checks.',
+            'Added a custom message composer to test live transmission behavior across HTTP/SMTP vs. HTTPS/SMTPS flows.'
+        ],
+        liveUrl: '',
+        githubUrl: 'https://github.com/muhammad-abdullaahh/Silent-Snare'
+    },
+    'cipherguard': {
+        title: 'CipherGuard — Public Key Encryption Simulator',
+        image: 'assets/images/projects/cipherguard.png',
+        summary: 'A Python cryptography and application-security simulation tool built for TechWiz 6 (Aptech Global Competition) demonstrating Public Key Encryption, VPN tunneling, and digital signatures.',
+        tags: ['Python', 'Public Key Crypto', 'Digital Signatures', 'Email Security', 'AppSec'],
+        highlights: [
+            'Simulated end-to-end Public Key Encryption (PKE) workflows across secure email, VPN encryption, and digital signature verification.',
+            'Built modular Python utilities (crypto_utils.py, digital_signature.py, attacker.py) comparing plaintext interception vs. encrypted channels.',
+            'Included both GUI and CLI workflows with event logging for educational security demonstrations.'
+        ],
+        liveUrl: '',
+        githubUrl: 'https://github.com/muhammad-abdullaahh/CipherGuard'
     }
 };
 
@@ -157,7 +183,13 @@ function openProjectModal(projectKey) {
         modalHighlights.appendChild(li);
     });
 
-    modalLiveLink.href = project.liveUrl;
+    if (project.liveUrl) {
+        modalLiveLink.href = project.liveUrl;
+        modalLiveLink.style.display = 'inline-flex';
+    } else {
+        modalLiveLink.removeAttribute('href');
+        modalLiveLink.style.display = 'none';
+    }
     modalGithubLink.href = project.githubUrl;
 
     projectModal.classList.add('active');
