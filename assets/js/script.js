@@ -227,6 +227,68 @@ if (projectModal) {
     });
 }
 
+const CERTIFICATES = {
+    'bytecorp': {
+        title: 'ByteCorp Technologies — Internship Completion Certificate',
+        subtitle: 'Software Development Engineer Intern • Jul 13, 2026 – Oct 30, 2026 (CNIC redacted for privacy)',
+        image: 'assets/images/certificates/bytecorp-certificate.jpg'
+    },
+    'techathon-cert': {
+        title: 'Techathon 2.0 — Certificate of Appreciation',
+        subtitle: 'Organizing Team Member • Bahria University Developers Society (BUDS)',
+        image: 'assets/images/certificates/techathon-certificate.jpg'
+    },
+    'techathon-shield': {
+        title: 'Techathon 2.0 — Appreciation Award Shield',
+        subtitle: 'Department of Software Engineering & BUDS • Bahria University',
+        image: 'assets/images/certificates/techathon-shield.jpg'
+    },
+    'datacamp': {
+        title: 'AI Engineer for Developers Associate',
+        subtitle: 'DataCamp • March 18, 2026 • ID: AIEDA0019679888612',
+        image: 'assets/images/certificates/datacamp-ai-engineer.jpg'
+    }
+};
+
+const certModal = document.getElementById('cert-modal');
+const certModalClose = document.getElementById('cert-modal-close');
+const certModalImg = document.getElementById('cert-modal-img');
+const certModalTitle = document.getElementById('cert-modal-title');
+const certModalSubtitle = document.getElementById('cert-modal-subtitle');
+
+function openCertModal(certKey) {
+    const cert = CERTIFICATES[certKey];
+    if (!cert || !certModal) return;
+
+    certModalImg.src = cert.image;
+    certModalImg.alt = cert.title;
+    certModalTitle.textContent = cert.title;
+    certModalSubtitle.textContent = cert.subtitle;
+    certModal.classList.add('active');
+}
+
+function closeCertModal() {
+    if (certModal) {
+        certModal.classList.remove('active');
+    }
+}
+
+document.querySelectorAll('.open-cert-modal').forEach(btn => {
+    btn.addEventListener('click', () => {
+        openCertModal(btn.getAttribute('data-cert'));
+    });
+});
+
+if (certModalClose) {
+    certModalClose.addEventListener('click', closeCertModal);
+}
+
+if (certModal) {
+    certModal.addEventListener('click', (e) => {
+        if (e.target === certModal) closeCertModal();
+    });
+}
+
 if (successModal) {
     successModal.addEventListener('click', (e) => {
         if (e.target === successModal) closeModal();
@@ -236,6 +298,7 @@ if (successModal) {
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
         closeProjectModal();
+        closeCertModal();
         closeModal();
     }
 });

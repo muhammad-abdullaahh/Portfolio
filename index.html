@@ -277,7 +277,7 @@
                     </div>
                     <div class="exp-title-group">
                         <div class="exp-title-row">
-                            <h3>Software Engineer Intern</h3>
+                            <h3>Software Development Engineer Intern</h3>
                             <span class="exp-badge">Jul 2026 – Oct 2026</span>
                         </div>
                         <h4 class="company-name">ByteCorp Technologies <span class="exp-type">• Internship</span></h4>
@@ -296,6 +296,13 @@
                         <span>API Integration</span>
                         <span>.NET</span>
                         <span>Git &amp; GitHub</span>
+                    </div>
+                    <div class="exp-attachments">
+                        <button type="button" class="proof-pill open-cert-modal" data-cert="bytecorp">
+                            <img src="assets/images/certificates/bytecorp-certificate.jpg"
+                                alt="ByteCorp Internship Completion Certificate">
+                            <span><i class='bx bx-award'></i> Completion Certificate</span>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -331,6 +338,50 @@
                 </div>
             </div>
 
+            <div class="experience-card">
+                <div class="exp-header">
+                    <div class="exp-icon">
+                        <i class='bx bx-group'></i>
+                    </div>
+                    <div class="exp-title-group">
+                        <div class="exp-title-row">
+                            <h3>PR &amp; Outreach Head</h3>
+                            <span class="exp-badge active"><span class="pulse-dot"></span> Sep 2024 – Present</span>
+                        </div>
+                        <h4 class="company-name">BUDS – Bahria University Developers Society <span class="exp-type">•
+                                Leadership</span></h4>
+                        <p class="exp-location"><i class='bx bx-map-pin'></i> Karachi, Sindh, Pakistan • On-site</p>
+                    </div>
+                </div>
+                <div class="exp-body">
+                    <ul class="exp-list">
+                        <li>Coordinate outreach with industry professionals, guest speakers, and partner organizations
+                            for technical workshops, coding competitions, and student dev events.</li>
+                        <li>Manage external communications, sponsorship proposals, and cross-functional collaboration
+                            across technical and operations teams.</li>
+                    </ul>
+                    <div class="exp-skills">
+                        <span>Leadership</span>
+                        <span>Public Relations</span>
+                        <span>Community Outreach</span>
+                        <span>Event Management</span>
+                        <span>Stakeholder Communication</span>
+                    </div>
+                    <div class="exp-attachments">
+                        <button type="button" class="proof-pill open-cert-modal" data-cert="techathon-cert">
+                            <img src="assets/images/certificates/techathon-certificate.jpg"
+                                alt="Techathon 2.0 Appreciation Certificate">
+                            <span><i class='bx bx-certification'></i> Techathon 2.0 Certificate</span>
+                        </button>
+                        <button type="button" class="proof-pill open-cert-modal" data-cert="techathon-shield">
+                            <img src="assets/images/certificates/techathon-shield.jpg"
+                                alt="Techathon 2.0 Appreciation Award Shield">
+                            <span><i class='bx bx-trophy'></i> Techathon 2.0 Shield</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
             <div class="credentials-grid">
                 <div class="credential-card">
                     <div class="exp-icon">
@@ -362,6 +413,9 @@
                         <span class="credential-label">Certification • March 2026</span>
                         <h4>AI Engineer for Developers Associate</h4>
                         <p>DataCamp • ID: <code>AIEDA0019679888612</code></p>
+                        <button type="button" class="cred-link-btn open-cert-modal" data-cert="datacamp">
+                            <i class='bx bx-show'></i> View Certificate
+                        </button>
                     </div>
                 </div>
             </div>
@@ -646,6 +700,18 @@
                     GitHub Repo <i class='bx bxl-github'></i>
                 </a>
             </div>
+        </div>
+    </div>
+
+    <!-- Certificate / Award Viewer Modal -->
+    <div id="cert-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+        <div class="modal-content cert-modal-content">
+            <button type="button" class="modal-close" id="cert-modal-close" aria-label="Close certificate preview">
+                <i class='bx bx-x'></i>
+            </button>
+            <img id="cert-modal-img" src="" alt="" class="cert-modal-img">
+            <h3 id="cert-modal-title"></h3>
+            <p id="cert-modal-subtitle" class="cert-modal-subtitle"></p>
         </div>
     </div>
 
